@@ -1,5 +1,5 @@
 # MVP List
-BingeWorthy is an original website taking inspiration from rotten tomatoes, facebook, and other similar sites to allow users to share what they've been watching and more importantly allow users to decide what to watch.
+BingeWorthy is an original website taking inspiration from rotten tomatoes, vero, and other similar sites to allow users to share what they've been watching and more importantly allow users to decide what to watch.
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
