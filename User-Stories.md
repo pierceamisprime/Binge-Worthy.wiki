@@ -91,4 +91,24 @@
 * As a logged in user, I want to be able to delete reviews by clicking a menu button that displays a delete option on the associated product anywhere that a review appears.
   * When I'm on the /posts, or /users/:id pages:
     * I can click "Delete" to permanently delete a review I've made.
+
+# Friends
+
+### Viewing Friends
+* As a logged-in user, I want to be able to view my list of friends.
+  * When I'm on my /users/:id page:
+    * I can see a list of my friends' usernames or profile pictures.
+      * So that I can quickly access and navigate to their profiles.
+
+### Adding Friends
+* As a logged-in user, I want to be able to add friends to my friends list.
+  * When I'm on the /users/:id page or viewing a user's profile:
+    * I can click on an "Add Friend" button to add that user to my friends list.
+      * So that I can connect and interact with other users/user's posts on the platform.
+
+### Deleting Friends
+* As a logged-in user, I want to be able to remove friends from my network.
+  * When I'm on my friends /users/:id page:
+    * I can click on a "Remove Friend" button next to a friend's name or profile.
+      * So that I can remove friends that I don't want to be connected with.
  
