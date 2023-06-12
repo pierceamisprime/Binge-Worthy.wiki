@@ -87,8 +87,8 @@
     * I can click "Edit" to make permanent changes to reviews I've made.
       * So that I can fix any errors I make in my review.
 
-### Deleting Posts/Reviews
-* As a logged in user, I want to be able to delete my posts and reviews by clicking a menu button that displays a delete option on the associated product anywhere that post or review appears.
+### Deleting Reviews
+* As a logged in user, I want to be able to delete reviews by clicking a menu button that displays a delete option on the associated product anywhere that a review appears.
   * When I'm on the /posts, or /users/:id pages:
-    * I can click "Delete" to permanently delete a post or review I've made.
+    * I can click "Delete" to permanently delete a review I've made.
  
