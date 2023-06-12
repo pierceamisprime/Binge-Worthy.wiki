@@ -5,6 +5,8 @@ Log-in
 <img width="1440" alt="Screenshot 2023-06-12 at 3 11 07 PM" src="https://github.com/pierceamisprime/Binge-Worthy/assets/113329945/573237b7-54aa-444f-a293-937bff619ba1">
 
 Sign-up 
+
+
 <img width="443" alt="Screenshot 2023-06-12 at 3 13 58 PM" src="https://github.com/pierceamisprime/Binge-Worthy/assets/113329945/b4b3b898-1dd5-414e-99bc-99714f0c2669">
 
 
