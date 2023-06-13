@@ -1,4 +1,5 @@
 
-<img width="989" alt="Screenshot 2023-06-12 at 4 08 38 PM" src="https://github.com/pierceamisprime/Binge-Worthy/assets/113329945/5d7c48b9-0f66-4bb1-a2c2-d1794695f448">
+<img width="934" alt="Screenshot 2023-06-13 at 12 33 10 PM" src="https://github.com/pierceamisprime/Binge-Worthy/assets/113329945/738e94e3-25f8-4b4c-a173-914814b0208d">
+
 
 
